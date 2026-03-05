@@ -1,0 +1,6 @@
+.env
+.claude/
+venv/
+*.csv
+__pycache__/
+.DS_Store
